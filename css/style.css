@@ -1,0 +1,22 @@
+.img-01{
+    width: 350px;
+    height: 350px;
+    border-radius:25px;
+}
+
+.contenedor{
+    background-image: url(Manga_Kissa.webp);
+    display: flex;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 230px;
+}
+
+.contenedor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 500vh;
+    position: relative;
+}
